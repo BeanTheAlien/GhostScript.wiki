@@ -88,7 +88,7 @@ remEvent(string name, function exec = null? null): void
 Removes an event listener to the target.\
 Should `exec` be null, removes all associated listeners from the given name.
 
-**Deprecated since @v0.0.9. See [alias (directive)](https://github.com/BeanTheAlien/GhostScript/wiki/directives/alias).**
+**Deprecated since @v0.0.9. See [alias (directive)](https://github.com/BeanTheAlien/GhostScript/wiki/directives/alias).**\
 [Method reference](https://github.com/BeanTheAlien/GhostScript/wiki/setNick)
 ```
 setNick(string nick)
